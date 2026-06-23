@@ -1,0 +1,61 @@
+/*
+  🧠 PROJECT: Overflow Lab — hidden/scroll/auto
+*/
+
+/* STEP 1 — Layout so overflow is easy to see */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* STEP 2 — Base box styling */
+
+.box {
+  background-color: #f8f8f8;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  height: 180px;
+}
+
+.long-content {
+    white-space: nowrap;
+    width: 150px;
+}
+
+/* STEP 3 — overflow: visible */
+
+.box--visible {
+  overflow: visible;
+}
+
+/* STEP 4 — overflow: hidden */
+
+.box--hidden {
+  overflow: hidden;
+}
+
+/* STEP 5 — overflow: scroll */
+
+.box--scroll {
+  overflow: scroll;
+}
+
+/* STEP 6 — overflow: auto */
+
+.box--auto {
+  overflow: auto;
+}
